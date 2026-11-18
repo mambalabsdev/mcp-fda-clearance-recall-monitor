@@ -1,0 +1,57 @@
+{
+  "name": "@mambalabsdev/mcp-fda-clearance-recall-monitor",
+  "version": "1.0.0",
+  "description": "MCP server for FDA Clearance and Recall Monitor: 510(k), PMA, and recalls from openFDA.",
+  "type": "module",
+  "bin": {
+    "mcp-fda-clearance-recall-monitor": "./build/index.js"
+  },
+  "files": [
+    "build",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x build/index.js",
+    "test": "npm run build && node --test test/*.test.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "fda",
+    "openfda",
+    "510k",
+    "pma",
+    "recalls",
+    "medical-devices",
+    "drug-recalls",
+    "food-recalls",
+    "regulatory",
+    "scraper",
+    "apify",
+    "mcp",
+    "apify",
+    "clay"
+  ],
+  "author": "Mamba Labs <labs@mambamindsetgrowth.com>",
+  "license": "MIT",
+  "homepage": "https://apify.com/mambalabs/fda-clearance-recall-monitor",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mambalabsdev/mcp-fda-clearance-recall-monitor"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "typescript": "5.9.3"
+  },
+  "mcpName": "com.mambabuilt/mcp-fda-clearance-recall-monitor"
+}

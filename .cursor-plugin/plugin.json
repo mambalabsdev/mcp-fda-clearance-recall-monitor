@@ -1,0 +1,45 @@
+{
+  "name": "mcp-fda-clearance-recall-monitor",
+  "displayName": "FDA Clearance and Recall Monitor",
+  "version": "1.0.0",
+  "description": "MCP server for FDA Clearance and Recall Monitor: 510(k), PMA, and recalls from openFDA.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com"
+  },
+  "homepage": "https://mambabuilt.com",
+  "repository": "https://github.com/mambalabsdev/mcp-fda-clearance-recall-monitor",
+  "license": "MIT",
+  "category": "productivity",
+  "tags": [
+    "fda",
+    "openfda",
+    "510k",
+    "pma",
+    "recalls",
+    "medical-devices",
+    "drug-recalls",
+    "food-recalls",
+    "regulatory",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "fda",
+    "openfda",
+    "510k",
+    "pma",
+    "recalls",
+    "medical-devices",
+    "drug-recalls",
+    "food-recalls",
+    "regulatory",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "mcpServers": ".mcp.json"
+}
