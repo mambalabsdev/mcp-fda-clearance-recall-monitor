@@ -1,6 +1,6 @@
 {
   "name": "@mambalabsdev/mcp-fda-clearance-recall-monitor",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server for FDA Clearance and Recall Monitor: 510(k), PMA, and recalls from openFDA.",
   "type": "module",
   "bin": {
