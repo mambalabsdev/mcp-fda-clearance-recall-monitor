@@ -214,7 +214,7 @@ server.registerTool(
       "Search openFDA for 510(k) clearances, PMA approvals, and device, drug, and food recalls by company name, device product code, or date range. Returns one row per record, newest first, with record ID, company, product, decision or recall class, dates, reason, and lots, plus a free summary row per input and dataset.",
     annotations: {
       title: "Search FDA clearances and recalls",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,

@@ -1,7 +1,7 @@
 {
   "manifest_version": "0.3",
   "name": "mcp-fda-clearance-recall-monitor",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "MCP server for FDA Clearance and Recall Monitor: 510(k), PMA, and recalls from openFDA.",
   "author": {
     "name": "Mamba Labs"
