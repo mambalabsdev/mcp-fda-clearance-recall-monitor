@@ -1,0 +1,54 @@
+{
+  "name": "mamba-fda-clearance-recall-monitor",
+  "displayName": "FDA Clearance and Recall Monitor",
+  "version": "1.0.2",
+  "description": "MCP server for FDA Clearance and Recall Monitor: 510(k), PMA, and recalls from openFDA.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/fda-clearance-recall-monitor",
+  "repository": "https://github.com/mambalabsdev/mcp-fda-clearance-recall-monitor",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "fda",
+    "openfda",
+    "510k",
+    "pma",
+    "recalls",
+    "medical-devices",
+    "drug-recalls",
+    "food-recalls",
+    "regulatory",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/fda-clearance-recall-monitor",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-fda-clearance-recall-monitor/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-fda-clearance-recall-monitor": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-fda-clearance-recall-monitor@1.0.2"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
