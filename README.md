@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs FDA Clearance and Recall Monitor actor on Apify. FDA clearances and recalls as rows.
 
+![FDA Clearance and Recall Monitor output sample](docs/screenshots/fda-clearance-recall-monitor.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
